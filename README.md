@@ -100,7 +100,7 @@
 
 <!-- BIBLE-VERSE-START -->
 
-> **How beautiful on the mountains are the feet of those who bring good news, who proclaim peace, who bring good tidings, who proclaim salvation, who say to Zion, "Your God reigns!" - Isaiah 52:7 (NIV)**
+> **Jesus looked at them and said, "With man this is impossible, but with God all things are possible." - Matthew 19:26 (NIV)**
 <!-- BIBLE-VERSE-END -->
 ---
 **Thanks for stopping by. Stay blessed, stay coding.**  
